@@ -5,7 +5,6 @@
 |---|---|
 | **Author** | Mohammed Sohaib Lalmi |
 | **Course** | DATA BOOTCAMP, YearUp United |
-| **Instructor** | Nigel Caldon |
 | **Date** | November 2026 |
 | **Sales Territory Analyzed** | Colorado (West Region) |
 
